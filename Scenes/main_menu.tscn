@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://bhde8k8oa8yv5" path="res://scripts/main_menu.gd" id="1_28flt"]
 [ext_resource type="FontFile" uid="uid://kb80if38hbxw" path="res://fonts/Roboto-Bold.ttf" id="2_1ehe0"]
-[ext_resource type="Texture2D" uid="uid://cljbp0jslbcf7" path="res://last_one_out_main_bg_720x1280.png" id="2_n45e2"]
-[ext_resource type="Texture2D" uid="uid://bsvg04mkbj6fg" path="res://last_one_out_prototip_256x256.png" id="3_ce3w2"]
+[ext_resource type="Texture2D" uid="uid://cljbp0jslbcf7" path="res://assets/last_one_out_main_bg_720x1280.png" id="2_n45e2"]
+[ext_resource type="Texture2D" uid="uid://bsvg04mkbj6fg" path="res://assets/last_one_out_prototip_256x256.png" id="3_ce3w2"]
 [ext_resource type="FontFile" uid="uid://t703il43rgq6" path="res://fonts/Roboto-Regular.ttf" id="4_n45e2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
