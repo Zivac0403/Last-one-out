@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cljbp0jslbcf7"
-path="res://.godot/imported/last_one_out_main_bg_720x1280.png-4fd41e5c6c5bac6355bbafa74819f43c.ctex"
+uid="uid://bsvg04mkbj6fg"
+path="res://.godot/imported/last_one_out_prototip_256x256.png-6eba0f6b8b66b847f3163260306cd1ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://last_one_out_main_bg_720x1280.png"
-dest_files=["res://.godot/imported/last_one_out_main_bg_720x1280.png-4fd41e5c6c5bac6355bbafa74819f43c.ctex"]
+source_file="res://assets/last_one_out_prototip_256x256.png"
+dest_files=["res://.godot/imported/last_one_out_prototip_256x256.png-6eba0f6b8b66b847f3163260306cd1ad.ctex"]
 
 [params]
 
